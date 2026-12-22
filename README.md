@@ -11,7 +11,6 @@ Hardware Design Engineer passionate about smart wearables, robots, and embedded 
 ## Services
 
 - **PCB Design** — Schematic capture, mixed-signal PCB design, component selection, and manufacturing preparation
-- **Mechanical Design** — Functional, manufacturable, and aesthetically pleasing enclosures and assemblies
 - **Hardware Prototyping** — Prototype development and hardware validation
 - **Product Collaboration** — Working with teams to transform ideas into practical hardware products
 
@@ -59,40 +58,16 @@ A custom vision board hardware project.
 
 A custom development board for embedded hardware experimentation.
 
-## Project Gallery
-
-| Project | Preview |
-|---|---|
-| Keyboard | ![Keyboard](img/portfolio/Keyboard.webp) |
-| Modular Accelerator | ![Modular Accelerator](img/portfolio/Modular%20Accelerator%20CONV.webp) |
-| Mixed-Signal PCB | ![Mixed-Signal PCB](img/portfolio/MixSigPCBV2.webp) |
-| Smartband | ![Smartband](img/portfolio/Smartband.webp) |
-| RF Remote | ![RF Remote](img/portfolio/RFRemote.webp) |
-| Vision Board | ![Vision Board](img/portfolio/VisionBoard.webp) |
-| Development Board | ![Development Board](img/portfolio/Devboard.webp) |
-
 ## Portfolio Highlights
 
 - 6+ completed and featured projects
 - 2 projects currently in progress
 - Embedded hardware and wearable electronics experience
 - PCB and mechanical design capabilities
-- Downloadable CV
 
 ## Download CV
 
 [Download Abdul Rafey's CV](Abdul%20Rafey%20-%20CV.pdf)
-
-## Technologies
-
-- HTML5
-- CSS3 and SCSS
-- Bootstrap
-- JavaScript and jQuery
-- Owl Carousel
-- Slick
-- Magnific Popup
-- GitHub Pages
 
 ## Contact
 
@@ -101,29 +76,3 @@ Open to hardware design, embedded systems, prototyping, and collaboration opport
 - [LinkedIn](https://www.linkedin.com/in/m-abdul-rafey/)
 - [Email](mailto:abdulrafey010@gmail.com)
 - [Book a meeting](https://calendly.com/abdulrafey010/work-related)
-
-## Run Locally
-
-```bash
-git clone https://github.com/AbdulRafey-007/portfolio.git
-cd portfolio
-python3 -m http.server 8000
-```
-
-Open <http://localhost:8000> in your browser.
-
-## Website Structure
-
-```text
-portfolio/
-├── index.html
-├── Abdul Rafey - CV.pdf
-├── css/
-├── js/
-├── scss/
-└── img/
-    ├── about/
-    ├── banner/
-    ├── portfolio/
-    └── svg_icon/
-```
